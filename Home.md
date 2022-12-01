@@ -1,8 +1,8 @@
 Welcome to the dont-repeat-yourself-component-building-block wiki!
 
 ## Navigeer door deze wiki heen. 
-* 📐 [Ontwerp]()
 * 👀 [Analyse]()
+* 📐 [Ontwerp]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()

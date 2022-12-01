@@ -2,7 +2,7 @@ Welcome to the dont-repeat-yourself-component-building-block wiki!
 
 ## Navigeer door deze wiki heen. 
 * 👀 [Analyse]()
-* 📐 [Ontwerp]()
+* 📐 [Ontwerp](https://github.com/EmonaSantiago/dont-repeat-yourself-component-building-block/wiki/Ontwerpen)
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()

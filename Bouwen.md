@@ -1,0 +1,3 @@
+<img width="385" alt="Schermafbeelding 2022-11-14 om 16 57 44" src="https://user-images.githubusercontent.com/90447045/205045095-55b58cff-e1b6-425e-9b21-15385ebeb521.png">
+<img width="382" alt="Schermafbeelding 2022-11-14 om 16 58 06" src="https://user-images.githubusercontent.com/90447045/205045106-822a09f6-dbef-43e9-9cf7-d6fea1ec366d.png">
+<img width="1440" alt="Schermafbeelding 2022-11-15 om 13 58 09" src="https://user-images.githubusercontent.com/90447045/205045130-75a7f4ad-fa7d-4828-b357-65ebfe4a61a9.png">

@@ -6,3 +6,7 @@
 ### Stuk code
 <img width="685" alt="Schermafbeelding 2022-12-19 om 10 58 34" src="https://user-images.githubusercontent.com/90447045/208399073-d29ac32e-b26a-4546-b7e6-484027157608.png">
 <img width="330" alt="Schermafbeelding 2022-12-19 om 10 57 43" src="https://user-images.githubusercontent.com/90447045/208399083-ebd0cfbc-b8fe-429d-818c-6d2a226fab33.png">
+
+Versie 01 testen: 
+
+link repo: https://github.com/EmonaSantiago/component
